@@ -1,0 +1,41 @@
+name: 🎨 canvas
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: readme-writer
+  cancel-in-progress: false
+
+jobs:
+  paint:
+    if: startsWith(github.event.issue.title, 'paint') || startsWith(github.event.issue.title, 'Paint')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 🖌️ apply the pixel
+        env:
+          TITLE: ${{ github.event.issue.title }}
+        run: python3 scripts/canvas.py "$TITLE"
+
+      - name: 🤖 commit
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets data/canvas.json
+          git diff --cached --quiet || git commit -m "🎨 a stranger painted a pixel"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs && git push && break; sleep $((i*3)); done
+
+      - name: 💬 reply and close
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUM" -R "$GITHUB_REPOSITORY" --body-file data/.reply.md
+          gh issue close "$NUM" -R "$GITHUB_REPOSITORY"
