@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #27</code> · <code>🧬 generation 432</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
+<p align=center><code>💓 heartbeat #28</code> · <code>🧬 generation 448</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “today's forecast: 80% chance of segfaults, clearing by evening.”</i></sub></p>
+<p align=center><sub><i>🥠 “a README is just a website that refuses to admit it.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-21 09:07 UTC │ ☀️ daylight    │ gen     448 │ pop   84 │ moon  91%
 2026-12-21 08:54 UTC │ ☀️ daylight    │ gen     432 │ pop   95 │ moon  91%
 2026-12-21 08:07 UTC │ ☀️ daylight    │ gen     416 │ pop  107 │ moon  91%
 2026-12-21 07:07 UTC │ 🌅 sunrise      │ gen     400 │ pop  140 │ moon  91%
 2026-12-21 06:07 UTC │ 🌅 sunrise      │ gen     384 │ pop  151 │ moon  90%
 2026-12-21 05:07 UTC │ 🌅 sunrise      │ gen     368 │ pop  222 │ moon  90%
-2026-12-21 04:07 UTC │ 🌙 deep night   │ gen     352 │ pop  203 │ moon  90%
 ```
 <!--LOG:end-->
 
