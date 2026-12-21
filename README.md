@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #17</code> · <code>🧬 generation 272</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
+<p align=center><code>💓 heartbeat #18</code> · <code>🧬 generation 288</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “sleep is a garbage collector for the brain. run it more often.”</i></sub></p>
+<p align=center><sub><i>🥠 “if it compiles on the first try, be very afraid.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<p align=center><i>the robot couldn't see any projects this hour. check back later.</i></p>
+<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../http-pot">http-pot</a></h3><sub>HTTP honeypot in Rust/axum: fake logins, credential capture, tarpits, link maze, gzip bomb, Postgres logging</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../duck-life-rust">duck-life-rust</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-21 01:51 UTC │ 🌙 deep night   │ gen     288 │ pop  268 │ moon  89%
 2026-12-21 00:07 UTC │ 🌙 deep night   │ gen     272 │ pop  383 │ moon  89%
 2026-12-20 23:07 UTC │ 🌙 deep night   │ gen     256 │ pop   39 │ moon  89%  │ 💥 extinction! reseeded
 2026-12-20 22:24 UTC │ 🌙 deep night   │ gen     240 │ pop   46 │ moon  88%
 2026-12-20 22:07 UTC │ 🌙 deep night   │ gen     224 │ pop   71 │ moon  88%
 2026-12-20 21:07 UTC │ 🌙 deep night   │ gen     208 │ pop   63 │ moon  88%
-2026-12-20 20:37 UTC │ 🌆 dusk         │ gen     192 │ pop   80 │ moon  88%
 ```
 <!--LOG:end-->
 
