@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #24</code> · <code>🧬 generation 384</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
+<p align=center><code>💓 heartbeat #25</code> · <code>🧬 generation 400</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “today's forecast: 80% chance of segfaults, clearing by evening.”</i></sub></p>
+<p align=center><sub><i>🥠 “the cloud is just someone else's computer having a bad day.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-21 07:07 UTC │ 🌅 sunrise      │ gen     400 │ pop  140 │ moon  91%
 2026-12-21 06:07 UTC │ 🌅 sunrise      │ gen     384 │ pop  151 │ moon  90%
 2026-12-21 05:07 UTC │ 🌅 sunrise      │ gen     368 │ pop  222 │ moon  90%
 2026-12-21 04:07 UTC │ 🌙 deep night   │ gen     352 │ pop  203 │ moon  90%
 2026-12-21 03:36 UTC │ 🌙 deep night   │ gen     336 │ pop  224 │ moon  90%
 2026-12-21 02:07 UTC │ 🌙 deep night   │ gen     320 │ pop  188 │ moon  89%
-2026-12-21 02:04 UTC │ 🌙 deep night   │ gen     304 │ pop  172 │ moon  89%
 ```
 <!--LOG:end-->
 
