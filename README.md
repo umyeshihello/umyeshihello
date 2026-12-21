@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #18</code> · <code>🧬 generation 288</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
+<p align=center><code>💓 heartbeat #19</code> · <code>🧬 generation 304</code> · <code>🌕 waxing gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “if it compiles on the first try, be very afraid.”</i></sub></p>
+<p align=center><sub><i>🥠 “there are two hard problems: naming things, cache invalidation, and off-by-one errors.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-21 02:04 UTC │ 🌙 deep night   │ gen     304 │ pop  172 │ moon  89%
 2026-12-21 01:51 UTC │ 🌙 deep night   │ gen     288 │ pop  268 │ moon  89%
 2026-12-21 00:07 UTC │ 🌙 deep night   │ gen     272 │ pop  383 │ moon  89%
 2026-12-20 23:07 UTC │ 🌙 deep night   │ gen     256 │ pop   39 │ moon  89%  │ 💥 extinction! reseeded
 2026-12-20 22:24 UTC │ 🌙 deep night   │ gen     240 │ pop   46 │ moon  88%
 2026-12-20 22:07 UTC │ 🌙 deep night   │ gen     224 │ pop   71 │ moon  88%
-2026-12-20 21:07 UTC │ 🌙 deep night   │ gen     208 │ pop   63 │ moon  88%
 ```
 <!--LOG:end-->
 
