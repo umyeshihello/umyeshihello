@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #98</code> · <code>🧬 generation 1,568</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
+<p align=center><code>💓 heartbeat #99</code> · <code>🧬 generation 1,584</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 244 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “if it compiles on the first try, be very afraid.”</i></sub></p>
+<p align=center><sub><i>🥠 “the code is the documentation. the documentation is a lie. the lie is load-bearing.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-23 23:07 UTC │ 🌙 deep night   │ gen   1,584 │ pop   92 │ moon 100%
 2026-12-23 22:07 UTC │ 🌙 deep night   │ gen   1,568 │ pop   94 │ moon 100%
 2026-12-23 21:59 UTC │ 🌙 deep night   │ gen   1,552 │ pop   65 │ moon 100%
 2026-12-23 21:07 UTC │ 🌙 deep night   │ gen   1,536 │ pop   65 │ moon 100%
 2026-12-23 20:07 UTC │ 🌆 dusk         │ gen   1,520 │ pop   76 │ moon 100%
 2026-12-23 19:07 UTC │ 🌆 dusk         │ gen   1,504 │ pop   68 │ moon 100%
-2026-12-23 18:07 UTC │ 🌇 golden hour  │ gen   1,488 │ pop   54 │ moon 100%
 ```
 <!--LOG:end-->
 
