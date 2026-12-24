@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #124</code> · <code>🧬 generation 1,984</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 258 contributions</code></p>
+<p align=center><code>💓 heartbeat #125</code> · <code>🧬 generation 2,000</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 258 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “somewhere, a semicolon is plotting against you.”</i></sub></p>
+<p align=center><sub><i>🥠 “rewrite it in rust? i already did. twice.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-24 22:07 UTC │ 🌙 deep night   │ gen   2,000 │ pop   83 │ moon  99%
 2026-12-24 21:07 UTC │ 🌙 deep night   │ gen   1,984 │ pop   74 │ moon  99%
 2026-12-24 20:07 UTC │ 🌆 dusk         │ gen   1,968 │ pop  135 │ moon 100%
 2026-12-24 19:07 UTC │ 🌆 dusk         │ gen   1,952 │ pop  393 │ moon 100%
 2026-12-24 18:07 UTC │ 🌇 golden hour  │ gen   1,936 │ pop   49 │ moon 100%  │ 💥 extinction! reseeded
 2026-12-24 17:44 UTC │ 🌇 golden hour  │ gen   1,920 │ pop   94 │ moon 100%
-2026-12-24 17:07 UTC │ 🌇 golden hour  │ gen   1,904 │ pop   85 │ moon 100%
 ```
 <!--LOG:end-->
 
