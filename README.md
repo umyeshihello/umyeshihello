@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #122</code> · <code>🧬 generation 1,952</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 256 contributions</code></p>
+<p align=center><code>💓 heartbeat #123</code> · <code>🧬 generation 1,968</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 258 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “the best error message is the one that never shows up.”</i></sub></p>
+<p align=center><sub><i>🥠 “weeks of programming can save you hours of planning.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🔷 <a href="../../../vencord-neovim-editor">vencord-neovim-editor</a></h3><sub>Vencord plugin: write and edit Discord messages in Neovim</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../http-pot">http-pot</a></h3><sub>HTTP honeypot in Rust/axum: fake logins, credential capture, tarpits, link maze, gzip bomb, Postgres logging</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../duck-life-rust">duck-life-rust</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🔷 <a href="../../../vencord-neovim-editor">vencord-neovim-editor</a></h3><sub>Vencord plugin: write and edit Discord messages in Neovim</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../http-pot">http-pot</a></h3><sub>HTTP honeypot in Rust/axum: fake logins, credential capture, tarpits, link maze, gzip bomb, Postgres logging</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../duck-life-rust">duck-life-rust</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-24 20:07 UTC │ 🌆 dusk         │ gen   1,968 │ pop  135 │ moon 100%
 2026-12-24 19:07 UTC │ 🌆 dusk         │ gen   1,952 │ pop  393 │ moon 100%
 2026-12-24 18:07 UTC │ 🌇 golden hour  │ gen   1,936 │ pop   49 │ moon 100%  │ 💥 extinction! reseeded
 2026-12-24 17:44 UTC │ 🌇 golden hour  │ gen   1,920 │ pop   94 │ moon 100%
 2026-12-24 17:07 UTC │ 🌇 golden hour  │ gen   1,904 │ pop   85 │ moon 100%
 2026-12-24 16:07 UTC │ ☀️ daylight    │ gen   1,888 │ pop   70 │ moon 100%
-2026-12-24 15:07 UTC │ ☀️ daylight    │ gen   1,872 │ pop   68 │ moon 100%
 ```
 <!--LOG:end-->
 
