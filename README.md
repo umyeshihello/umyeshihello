@@ -17,7 +17,7 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #146</code> · <code>🧬 generation 2,336</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 275 contributions</code></p>
+<p align=center><code>💓 heartbeat #147</code> · <code>🧬 generation 2,352</code> · <code>🌕 full moon</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 275 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-25 17:46 UTC │ 🌇 golden hour  │ gen   2,352 │ pop  118 │ moon  97%
 2026-12-25 17:07 UTC │ 🌇 golden hour  │ gen   2,336 │ pop  133 │ moon  97%
 2026-12-25 16:07 UTC │ ☀️ daylight    │ gen   2,320 │ pop  172 │ moon  98%
 2026-12-25 15:07 UTC │ ☀️ daylight    │ gen   2,304 │ pop  187 │ moon  98%
 2026-12-25 14:07 UTC │ ☀️ daylight    │ gen   2,288 │ pop  214 │ moon  98%
 2026-12-25 13:07 UTC │ ☀️ daylight    │ gen   2,272 │ pop  385 │ moon  98%
-2026-12-25 12:07 UTC │ ☀️ daylight    │ gen   2,256 │ pop   37 │ moon  98%  │ 💥 extinction! reseeded
 ```
 <!--LOG:end-->
 
