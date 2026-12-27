@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #193</code> · <code>🧬 generation 3,088</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 313 contributions</code></p>
+<p align=center><code>💓 heartbeat #194</code> · <code>🧬 generation 3,104</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 313 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “git commit -m 'final' && git commit -m 'final2' && git commit -m 'ok actually final'”</i></sub></p>
+<p align=center><sub><i>🥠 “rewrite it in rust? i already did. twice.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-27 10:07 UTC │ ☀️ daylight    │ gen   3,104 │ pop   34 │ moon  89%  │ 💥 extinction! reseeded
 2026-12-27 09:07 UTC │ ☀️ daylight    │ gen   3,088 │ pop   42 │ moon  89%
 2026-12-27 08:07 UTC │ ☀️ daylight    │ gen   3,072 │ pop   55 │ moon  89%
 2026-12-27 07:15 UTC │ 🌅 sunrise      │ gen   3,056 │ pop   46 │ moon  90%
 2026-12-27 07:07 UTC │ 🌅 sunrise      │ gen   3,040 │ pop   71 │ moon  90%
 2026-12-27 06:07 UTC │ 🌅 sunrise      │ gen   3,024 │ pop  111 │ moon  90%
-2026-12-27 05:07 UTC │ 🌅 sunrise      │ gen   3,008 │ pop   83 │ moon  90%
 ```
 <!--LOG:end-->
 
