@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #185</code> · <code>🧬 generation 2,960</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 300 contributions</code></p>
+<p align=center><code>💓 heartbeat #186</code> · <code>🧬 generation 2,976</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 307 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “today's forecast: 80% chance of segfaults, clearing by evening.”</i></sub></p>
+<p align=center><sub><i>🥠 “there is no place like 127.0.0.1”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../undertone">undertone</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../snake-font">snake-font</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🔷 <a href="../../../vencord-neovim-editor">vencord-neovim-editor</a></h3><sub>Vencord plugin: write and edit Discord messages in Neovim</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../squishy-merge">squishy-merge</a></h3><sub>🫧 An ultra-squishy soft-body merge game for Android. Written in Rust, zero images, zero sound files, zero ads.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../undertone">undertone</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../snake-font">snake-font</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-27 03:07 UTC │ 🌙 deep night   │ gen   2,976 │ pop  137 │ moon  91%
 2026-12-27 02:07 UTC │ 🌙 deep night   │ gen   2,960 │ pop  213 │ moon  91%
 2026-12-27 01:07 UTC │ 🌙 deep night   │ gen   2,944 │ pop  145 │ moon  91%
 2026-12-27 00:49 UTC │ 🌙 deep night   │ gen   2,928 │ pop  162 │ moon  91%
 2026-12-27 00:07 UTC │ 🌙 deep night   │ gen   2,912 │ pop  168 │ moon  91%
 2026-12-26 23:07 UTC │ 🌙 deep night   │ gen   2,896 │ pop  184 │ moon  92%
-2026-12-26 22:07 UTC │ 🌙 deep night   │ gen   2,880 │ pop  244 │ moon  92%
 ```
 <!--LOG:end-->
 
