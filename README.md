@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #197</code> · <code>🧬 generation 3,152</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 313 contributions</code></p>
+<p align=center><code>💓 heartbeat #198</code> · <code>🧬 generation 3,168</code> · <code>🌕 waning gibbous</code> · <code>🎨 1 pixels painted by strangers</code> · <code>🏙️ 313 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “every bug is just a feature that hasn't found its audience.”</i></sub></p>
+<p align=center><sub><i>🥠 “it works on my machine, and my machine is the cloud now.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../squishy-merge">squishy-merge</a></h3><sub>🫧 An ultra-squishy soft-body merge game for Android. Written in Rust, zero images, zero sound files, zero ads.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../undertone">undertone</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../snake-font">snake-font</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../squishy-merge">squishy-merge</a></h3><sub>🫧 An ultra-squishy soft-body merge game for Android. Written in Rust, zero images, zero sound files, zero ads.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../undertone">undertone</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../snake-font">snake-font</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-27 14:07 UTC │ ☀️ daylight    │ gen   3,168 │ pop  150 │ moon  88%
 2026-12-27 13:07 UTC │ ☀️ daylight    │ gen   3,152 │ pop  192 │ moon  88%
 2026-12-27 12:07 UTC │ ☀️ daylight    │ gen   3,136 │ pop  195 │ moon  88%
 2026-12-27 11:07 UTC │ ☀️ daylight    │ gen   3,120 │ pop  385 │ moon  88%
 2026-12-27 10:07 UTC │ ☀️ daylight    │ gen   3,104 │ pop   34 │ moon  89%  │ 💥 extinction! reseeded
 2026-12-27 09:07 UTC │ ☀️ daylight    │ gen   3,088 │ pop   42 │ moon  89%
-2026-12-27 08:07 UTC │ ☀️ daylight    │ gen   3,072 │ pop   55 │ moon  89%
 ```
 <!--LOG:end-->
 
