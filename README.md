@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #219</code> · <code>🧬 generation 3,504</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 322 contributions</code></p>
+<p align=center><code>💓 heartbeat #220</code> · <code>🧬 generation 3,520</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 323 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “git commit -m 'final' && git commit -m 'final2' && git commit -m 'ok actually final'”</i></sub></p>
+<p align=center><sub><i>🥠 “today's forecast: 80% chance of segfaults, clearing by evening.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-28 08:07 UTC │ ☀️ daylight    │ gen   3,520 │ pop  110 │ moon  82%
 2026-12-28 07:07 UTC │ 🌅 sunrise      │ gen   3,504 │ pop  129 │ moon  82%
 2026-12-28 06:33 UTC │ 🌅 sunrise      │ gen   3,488 │ pop  139 │ moon  82%
 2026-12-28 06:07 UTC │ 🌅 sunrise      │ gen   3,472 │ pop  139 │ moon  83%
 2026-12-28 05:07 UTC │ 🌅 sunrise      │ gen   3,456 │ pop  204 │ moon  83%
 2026-12-28 04:07 UTC │ 🌙 deep night   │ gen   3,440 │ pop  395 │ moon  83%
-2026-12-28 03:07 UTC │ 🌙 deep night   │ gen   3,424 │ pop   40 │ moon  84%  │ 💥 extinction! reseeded
 ```
 <!--LOG:end-->
 
