@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #216</code> · <code>🧬 generation 3,456</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 316 contributions</code></p>
+<p align=center><code>💓 heartbeat #217</code> · <code>🧬 generation 3,472</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 317 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “the cloud is just someone else's computer having a bad day.”</i></sub></p>
+<p align=center><sub><i>🥠 “the code is the documentation. the documentation is a lie. the lie is load-bearing.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-28 06:07 UTC │ 🌅 sunrise      │ gen   3,472 │ pop  139 │ moon  83%
 2026-12-28 05:07 UTC │ 🌅 sunrise      │ gen   3,456 │ pop  204 │ moon  83%
 2026-12-28 04:07 UTC │ 🌙 deep night   │ gen   3,440 │ pop  395 │ moon  83%
 2026-12-28 03:07 UTC │ 🌙 deep night   │ gen   3,424 │ pop   40 │ moon  84%  │ 💥 extinction! reseeded
 2026-12-28 02:07 UTC │ 🌙 deep night   │ gen   3,408 │ pop   56 │ moon  84%
 2026-12-28 01:07 UTC │ 🌙 deep night   │ gen   3,392 │ pop   31 │ moon  84%
-2026-12-28 00:07 UTC │ 🌙 deep night   │ gen   3,376 │ pop   52 │ moon  85%
 ```
 <!--LOG:end-->
 
