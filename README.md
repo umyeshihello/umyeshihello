@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #225</code> · <code>🧬 generation 3,600</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 323 contributions</code></p>
+<p align=center><code>💓 heartbeat #226</code> · <code>🧬 generation 3,616</code> · <code>🌕 waning gibbous</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 323 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “the code is the documentation. the documentation is a lie. the lie is load-bearing.”</i></sub></p>
+<p align=center><sub><i>🥠 “rewrite it in rust? i already did. twice.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../cubism-browser">cubism-browser</a></h3><sub>A web browser where every tab is a cube planet and every link rolls it over an edge</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../squishy-merge">squishy-merge</a></h3><sub>🫧 An ultra-squishy soft-body merge game for Android. Written in Rust, zero images, zero sound files, zero ads.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../bs-ml-training">bs-ml-training</a></h3><sub>Beat Saber mapper: PyTorch architectures, training, evaluation, model checkpoints and ONNX export. No map or audio datasets.</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../cubism-browser">cubism-browser</a></h3><sub>A web browser where every tab is a cube planet and every link rolls it over an edge</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../counting-bot">counting-bot</a></h3><sub>Discord counting bot where Python and bash programs can count, each in its own Firecracker microVM</sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../squishy-merge">squishy-merge</a></h3><sub>🫧 An ultra-squishy soft-body merge game for Android. Written in Rust, zero images, zero sound files, zero ads.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../bs-ml">bs-ml</a></h3><sub><i>a mystery. the README is in the code.</i></sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../bs-ml-training">bs-ml-training</a></h3><sub>Beat Saber mapper: PyTorch architectures, training, evaluation, model checkpoints and ONNX export. No map or audio datasets.</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-28 14:07 UTC │ ☀️ daylight    │ gen   3,616 │ pop   90 │ moon  80%
 2026-12-28 13:07 UTC │ ☀️ daylight    │ gen   3,600 │ pop   95 │ moon  80%
 2026-12-28 12:07 UTC │ ☀️ daylight    │ gen   3,584 │ pop   94 │ moon  81%
 2026-12-28 11:07 UTC │ ☀️ daylight    │ gen   3,568 │ pop   57 │ moon  81%
 2026-12-28 10:07 UTC │ ☀️ daylight    │ gen   3,552 │ pop   72 │ moon  81%
 2026-12-28 09:07 UTC │ ☀️ daylight    │ gen   3,536 │ pop  105 │ moon  82%
-2026-12-28 08:07 UTC │ ☀️ daylight    │ gen   3,520 │ pop  110 │ moon  82%
 ```
 <!--LOG:end-->
 
