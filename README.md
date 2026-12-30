@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #266</code> · <code>🧬 generation 4,256</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 334 contributions</code></p>
+<p align=center><code>💓 heartbeat #267</code> · <code>🧬 generation 4,272</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 334 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “sleep is a garbage collector for the brain. run it more often.”</i></sub></p>
+<p align=center><sub><i>🥠 “the code is the documentation. the documentation is a lie. the lie is load-bearing.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-30 02:07 UTC │ 🌙 deep night   │ gen   4,272 │ pop   38 │ moon  66%
 2026-12-30 01:07 UTC │ 🌙 deep night   │ gen   4,256 │ pop   50 │ moon  66%
 2026-12-30 00:07 UTC │ 🌙 deep night   │ gen   4,240 │ pop   58 │ moon  67%
 2026-12-29 23:39 UTC │ 🌙 deep night   │ gen   4,224 │ pop   89 │ moon  67%
 2026-12-29 23:07 UTC │ 🌙 deep night   │ gen   4,208 │ pop   69 │ moon  67%
 2026-12-29 22:07 UTC │ 🌙 deep night   │ gen   4,192 │ pop   82 │ moon  67%
-2026-12-29 21:07 UTC │ 🌙 deep night   │ gen   4,176 │ pop   80 │ moon  68%
 ```
 <!--LOG:end-->
 
