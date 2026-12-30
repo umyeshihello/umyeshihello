@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #273</code> · <code>🧬 generation 4,368</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 337 contributions</code></p>
+<p align=center><code>💓 heartbeat #274</code> · <code>🧬 generation 4,384</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 341 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “every bug is just a feature that hasn't found its audience.”</i></sub></p>
+<p align=center><sub><i>🥠 “there is no place like 127.0.0.1”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🐹 <a href="../../../vmbox">vmbox</a></h3><sub>Run Docker images as cloud-hypervisor VM sandboxes, with a Daytona-style HTTP API</sub><br><br><code>Go</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🔷 <a href="../../../vencord-mutual-watchlist">vencord-mutual-watchlist</a></h3><sub>Vencord plugin: get notified when someone gains or loses a mutual server or friend with you</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🔷 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>📦 <a href="../../../rivet">rivet</a></h3><sub>Standalone rootless Linux container engine written in x86-64 assembly</sub><br><br><code>Assembly</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../cubism-browser">cubism-browser</a></h3><sub>A web browser where every tab is a cube planet and every link rolls it over an edge</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../voice-clipper">voice-clipper</a></h3><sub>Say "clip that" in a Discord call and the last 30 seconds get posted. Written in Rust.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🐹 <a href="../../../vmbox">vmbox</a></h3><sub>Run Docker images as cloud-hypervisor VM sandboxes, with a Daytona-style HTTP API</sub><br><br><code>Go</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🔷 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>TypeScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>📦 <a href="../../../rivet">rivet</a></h3><sub>Standalone rootless Linux container engine written in x86-64 assembly</sub><br><br><code>Assembly</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-30 08:07 UTC │ ☀️ daylight    │ gen   4,384 │ pop  105 │ moon  63%
 2026-12-30 07:07 UTC │ 🌅 sunrise      │ gen   4,368 │ pop  162 │ moon  64%
 2026-12-30 06:27 UTC │ 🌅 sunrise      │ gen   4,352 │ pop  167 │ moon  64%
 2026-12-30 06:07 UTC │ 🌅 sunrise      │ gen   4,336 │ pop  197 │ moon  64%
 2026-12-30 05:07 UTC │ 🌅 sunrise      │ gen   4,320 │ pop  284 │ moon  64%
 2026-12-30 04:07 UTC │ 🌙 deep night   │ gen   4,304 │ pop  395 │ moon  65%
-2026-12-30 03:07 UTC │ 🌙 deep night   │ gen   4,288 │ pop   35 │ moon  65%  │ 💥 extinction! reseeded
 ```
 <!--LOG:end-->
 
