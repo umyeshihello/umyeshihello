@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #289</code> · <code>🧬 generation 4,624</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 347 contributions</code></p>
+<p align=center><code>💓 heartbeat #290</code> · <code>🧬 generation 4,640</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 347 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “may your builds be green and your coffee strong.”</i></sub></p>
+<p align=center><sub><i>🥠 “there is no place like 127.0.0.1”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-30 22:07 UTC │ 🌙 deep night   │ gen   4,640 │ pop  158 │ moon  57%
 2026-12-30 21:24 UTC │ 🌙 deep night   │ gen   4,624 │ pop  224 │ moon  57%
 2026-12-30 21:07 UTC │ 🌙 deep night   │ gen   4,608 │ pop  226 │ moon  58%
 2026-12-30 20:07 UTC │ 🌆 dusk         │ gen   4,592 │ pop  379 │ moon  58%
 2026-12-30 19:07 UTC │ 🌆 dusk         │ gen   4,576 │ pop   50 │ moon  58%  │ 💥 extinction! reseeded
 2026-12-30 18:07 UTC │ 🌇 golden hour  │ gen   4,560 │ pop   46 │ moon  59%
-2026-12-30 17:07 UTC │ 🌇 golden hour  │ gen   4,544 │ pop   52 │ moon  59%
 ```
 <!--LOG:end-->
 
