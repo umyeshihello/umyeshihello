@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #291</code> · <code>🧬 generation 4,656</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 350 contributions</code></p>
+<p align=center><code>💓 heartbeat #292</code> · <code>🧬 generation 4,672</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 353 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “the cloud is just someone else's computer having a bad day.”</i></sub></p>
+<p align=center><sub><i>🥠 “sleep is a garbage collector for the brain. run it more often.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-31 00:07 UTC │ 🌙 deep night   │ gen   4,672 │ pop  159 │ moon  56%
 2026-12-30 23:07 UTC │ 🌙 deep night   │ gen   4,656 │ pop  148 │ moon  57%
 2026-12-30 22:07 UTC │ 🌙 deep night   │ gen   4,640 │ pop  158 │ moon  57%
 2026-12-30 21:24 UTC │ 🌙 deep night   │ gen   4,624 │ pop  224 │ moon  57%
 2026-12-30 21:07 UTC │ 🌙 deep night   │ gen   4,608 │ pop  226 │ moon  58%
 2026-12-30 20:07 UTC │ 🌆 dusk         │ gen   4,592 │ pop  379 │ moon  58%
-2026-12-30 19:07 UTC │ 🌆 dusk         │ gen   4,576 │ pop   50 │ moon  58%  │ 💥 extinction! reseeded
 ```
 <!--LOG:end-->
 
