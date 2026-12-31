@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #316</code> · <code>🧬 generation 5,056</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 377 contributions</code></p>
+<p align=center><code>💓 heartbeat #317</code> · <code>🧬 generation 5,072</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 379 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “rewrite it in rust? i already did. twice.”</i></sub></p>
+<p align=center><sub><i>🥠 “if it compiles on the first try, be very afraid.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../battery-bot">battery-bot</a></h3><sub>Discord bot that tells people to charge their phone when a screenshot shows a low battery</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../battery-bot">battery-bot</a></h3><sub>Discord bot that tells people to charge their phone when a screenshot shows a low battery</sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-31 22:07 UTC │ 🌙 deep night   │ gen   5,072 │ pop   83 │ moon  47%
 2026-12-31 21:07 UTC │ 🌙 deep night   │ gen   5,056 │ pop  113 │ moon  47%
 2026-12-31 20:07 UTC │ 🌆 dusk         │ gen   5,040 │ pop   92 │ moon  47%
 2026-12-31 19:07 UTC │ 🌆 dusk         │ gen   5,024 │ pop  112 │ moon  48%
 2026-12-31 18:45 UTC │ 🌇 golden hour  │ gen   5,008 │ pop   88 │ moon  48%
 2026-12-31 18:07 UTC │ 🌇 golden hour  │ gen   4,992 │ pop   72 │ moon  48%
-2026-12-31 17:07 UTC │ 🌇 golden hour  │ gen   4,976 │ pop  152 │ moon  49%
 ```
 <!--LOG:end-->
 
