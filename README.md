@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #307</code> · <code>🧬 generation 4,912</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 365 contributions</code></p>
+<p align=center><code>💓 heartbeat #308</code> · <code>🧬 generation 4,928</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 367 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “rewrite it in rust? i already did. twice.”</i></sub></p>
+<p align=center><sub><i>🥠 “there are two hard problems: naming things, cache invalidation, and off-by-one errors.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../voice-clipper">voice-clipper</a></h3><sub>Say "clip that" in a Discord call and the last 30 seconds get posted. Written in Rust.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../voice-clipper">voice-clipper</a></h3><sub>Say "clip that" in a Discord call and the last 30 seconds get posted. Written in Rust.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2026-12-31 14:07 UTC │ ☀️ daylight    │ gen   4,928 │ pop  172 │ moon  50%
 2026-12-31 13:07 UTC │ ☀️ daylight    │ gen   4,912 │ pop  263 │ moon  50%
 2026-12-31 12:07 UTC │ ☀️ daylight    │ gen   4,896 │ pop  386 │ moon  51%
 2026-12-31 11:07 UTC │ ☀️ daylight    │ gen   4,880 │ pop   42 │ moon  51%  │ 💥 extinction! reseeded
 2026-12-31 10:55 UTC │ ☀️ daylight    │ gen   4,864 │ pop   51 │ moon  51%
 2026-12-31 10:07 UTC │ ☀️ daylight    │ gen   4,848 │ pop   68 │ moon  52%
-2026-12-31 09:07 UTC │ ☀️ daylight    │ gen   4,832 │ pop   69 │ moon  52%
 ```
 <!--LOG:end-->
 
