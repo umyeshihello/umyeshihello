@@ -17,11 +17,11 @@
 </p>
 
 <!--STATS:start-->
-<p align=center><code>💓 heartbeat #327</code> · <code>🧬 generation 5,232</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 387 contributions</code></p>
+<p align=center><code>💓 heartbeat #328</code> · <code>🧬 generation 5,248</code> · <code>🌕 last quarter</code> · <code>🎨 2 pixels painted by strangers</code> · <code>🏙️ 394 contributions</code></p>
 <!--STATS:end-->
 
 <!--FORTUNE:start-->
-<p align=center><sub><i>🥠 “if it compiles on the first try, be very afraid.”</i></sub></p>
+<p align=center><sub><i>🥠 “somewhere, a semicolon is plotting against you.”</i></sub></p>
 <!--FORTUNE:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -69,7 +69,7 @@ pure python standard library, no dependencies, no third-party stat services. eve
 ## 🛠️ things i've made
 
 <!--PROJECTS:start-->
-<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>🐍 <a href="../../../battery-bot">battery-bot</a></h3><sub>Discord bot that tells people to charge their phone when a screenshot shows a low battery</sub><br><br><code>Python</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>⚙️ <a href="../../../obs-shadertoy">obs-shadertoy</a></h3><sub>OBS filter that runs Shadertoy GLSL shaders on any source. Windows (D3D11) and Linux (OpenGL).</sub><br><br><code>C++</code> &nbsp;⭐ 0</td></tr></table>
+<table><tr><td width="50%" valign="top"><h3>🦀 <a href="../../../CubismWM">CubismWM</a></h3><sub>A nested Wayland compositor in Rust with six cube planets, 36 workspaces and live window previews.</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🦀 <a href="../../../thistle">thistle</a></h3><sub>A small web browser engine written from scratch in Rust</sub><br><br><code>Rust</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>⚙️ <a href="../../../basalt-windows">basalt-windows</a></h3><sub>Unofficial daily Windows x64 builds of basalt. Release titles are upstream commit hashes.</sub><br><br><code>C++</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>🐍 <a href="../../../battery-bot">battery-bot</a></h3><sub>Discord bot that tells people to charge their phone when a screenshot shows a low battery</sub><br><br><code>Python</code> &nbsp;⭐ 0</td></tr><tr><td width="50%" valign="top"><h3>📦 <a href="../../../ClassicSkype">ClassicSkype</a></h3><sub>A Vencord userplugin inspired by Skype 7 for Windows</sub><br><br><code>CSS</code> &nbsp;⭐ 0</td><td width="50%" valign="top"><h3>✨ <a href="../../../vod-shelf">vod-shelf</a></h3><sub>Firefox add-on to watch, rewind, trim and download Twitch VODs, including recent streams missing from the channel page</sub><br><br><code>JavaScript</code> &nbsp;⭐ 0</td></tr></table>
 <!--PROJECTS:end-->
 
 <img src="assets/wave.svg" width="100%" />
@@ -94,12 +94,12 @@ this one's yours. **anyone can place a pixel.** open an issue titled `paint X Y 
 
 <!--LOG:start-->
 ```ansi
+2027-01-01 08:07 UTC │ ☀️ daylight    │ gen   5,248 │ pop  104 │ moon  42%
 2027-01-01 07:07 UTC │ 🌅 sunrise      │ gen   5,232 │ pop  123 │ moon  43%
 2027-01-01 06:07 UTC │ 🌅 sunrise      │ gen   5,216 │ pop   83 │ moon  43%
 2027-01-01 05:07 UTC │ 🌅 sunrise      │ gen   5,200 │ pop   79 │ moon  43%
 2027-01-01 04:07 UTC │ 🌙 deep night   │ gen   5,184 │ pop  110 │ moon  44%
 2027-01-01 03:07 UTC │ 🌙 deep night   │ gen   5,168 │ pop   93 │ moon  44%
-2027-01-01 02:07 UTC │ 🌙 deep night   │ gen   5,152 │ pop  109 │ moon  45%
 ```
 <!--LOG:end-->
 
